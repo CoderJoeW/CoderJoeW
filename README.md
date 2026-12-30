@@ -12,7 +12,7 @@
 
 [`LightningTables`](https://github.com/CoderJoeW/LightningTables) · [`Atlas`](https://github.com/CoderJoeW/Atlas) · [`rigs-and-pools-prototype`](https://github.com/CoderJoeW/rigs-and-pools-prototype) · [`Warpstones`](https://github.com/CoderJoeW/Warpstones)
 
-<sub>Every panel above is an SVG generated from live GitHub API data by [a workflow in this repo](.github/workflows/dashboard.yml) — no third-party stat services. Last sync 2026-12-29 12:45Z.</sub>
+<sub>Every panel above is an SVG generated from live GitHub API data by [a workflow in this repo](.github/workflows/dashboard.yml) — no third-party stat services. Last sync 2026-12-30 11:58Z.</sub>
 
 </div>
 <!-- dashboard:end -->
